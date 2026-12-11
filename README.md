@@ -43,5 +43,5 @@ I build Python automation, AI-assisted tools, and production-ready data pipeline
 - 🧠 **RemVest** — local-first AI memory (human in the loop)
 - 🚀 **Panopticon CVE Map** — CISA KEV integration, MD export, versioned chat
 - 🔒 **Murmur** — Zero-Knowledge secret scanner (pre-commit security layer)
-- 🤖 **CiLydian** — agentic CI on LangGraph (PyPI: `cilydian 0.3.0`)
+- 🤖 **CiLydian** — agentic CI on LangGraph
 - 📚 **Exploring:** RAG architecture, eval frameworks (Langfuse/Ragas), ClickHouse
